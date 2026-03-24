@@ -1,0 +1,5 @@
+ID,title,author,price,publishDate,digitalCopy
+25629de7-db61-423e-ba7c-ad1d7f915c32,The Art of Programming,Donald Knuth,199.99,1968-01-01,true
+f31d8566-9407-45b2-9139-7cca1e43b40d,Clean Code,Robert C. Martin,49.95,2008-08-01,true
+d6f75786-2ec1-45cc-bf78-4adacbac9c8a,Deep Work,Cal Newport,29.50,2016-01-05,false
+4924d623-2093-4518-8aa3-d8f52fb3bc82,Atomic Habits,James Clear,25.00,2018-10-16,true

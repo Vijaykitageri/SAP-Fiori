@@ -1,0 +1,16 @@
+GET http://localhost:4004/odata/v4/bookssrv/BookSet(c0f34629-699a-46a9-a204-d2b1c3d580e9)
+
+
+###
+GET http://localhost:4004/odata/v4/bookssrv/BookSet
+###
+POST  http://localhost:4004/odata/v4/bookssrv/BookSet
+Content-Type: application/json
+
+{
+  "title": "xxxx",
+  "author": "SPJhshs",
+  "price": 45.99,
+  "publishDate": "1999-10-20T00:00:00Z",
+  "digitalCopy": true
+}
