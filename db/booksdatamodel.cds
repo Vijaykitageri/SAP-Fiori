@@ -7,4 +7,4 @@ entity Books{
     price:Decimal(10, 2);
     publishDate:DateTime;
     digitalCopy:Boolean;
-}
+} vijay
